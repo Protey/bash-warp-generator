@@ -8,7 +8,7 @@
 2. Выбираем **`debian`**
 3. Вставляем команду (Shift + Insert):
 ```bash
-bash <(wget --inet4-only -qO- https://raw.githubusercontent.com/ImMALWARE/bash-warp-generator/main/warp_generator.sh)
+bash <(wget --inet4-only -qO- https://raw.githubusercontent.com/Protey/bash-warp-generator/main/warp_generator.sh)
 ```
 4. После того, как конфиг сгенерируется, копируем его, либо скачиваем файлом по ссылке и импортируем в AmneziaVPN!👍
 
@@ -24,13 +24,13 @@ bash <(wget --inet4-only -qO- https://raw.githubusercontent.com/ImMALWARE/bash-w
 6. После того, как конфиг сгенерируется, копируем его, либо скачиваем файлом по ссылке и импортируем в AmneziaVPN!👍
 
 ## Вариант 3: Replit
-1. Тыкаем сюда: [![Run on Repl.it](https://repl.it/badge/github/replit/upm)](https://replit.com/new/github/ImMALWARE/bash-warp-generator)
+1. Тыкаем сюда: [![Run on Repl.it](https://repl.it/badge/github/replit/upm)](https://replit.com/new/github/Protey/bash-warp-generator)
 2. Создаём аккаунт
 3. Нажимаем кнопку **`Run`** вверху
 4. После того, как конфиг сгенерируется, копируем его, либо скачиваем файлом по ссылке и импортируем в AmneziaVPN!👍
 
 ## Вариант 4: GitHub Codespaces
-1. Переходим по ссылке: https://github.com/ImMALWARE/bash-warp-generator/codespaces
+1. Переходим по ссылке: https://github.com/Protey/bash-warp-generator/codespaces
 2. Вводим учётные данные GitHub (потребуется авторизация, если вы не вошли в аккаунт)
 3. Нажимаем **`Create codespace on main`**
 4. Дожидаемся, пока среда загрузится (может занять 10–30 секунд)
@@ -69,7 +69,7 @@ bash warp_generator.sh
 ## Unable to create Wintun interface
 
 ### Решение 1: Удаление записи в реестре
-1.  Откройте "Редактор реестра" в Windows. Его можно найти в поиске, либо [выполнить команду](https://wiki.malw.link/windows/run) `regedit`.
+1.  Откройте "Редактор реестра" в Windows. Его можно найти в поиске, либо выполнить команду `regedit`.
 2.  Перейдите в **HKEY_CLASSES_ROOT** -> **CLSID**. Найдите и удалите раздел `{3d09c1ca-2bcc-40b7-b9bb-3f3ec143a87b}`.
 3.  Перезапустите приложение AmneziaWG.
 
@@ -77,7 +77,7 @@ bash warp_generator.sh
 
 1.  Удалите AmneziaWG в "Программах и компонентах"
 2.  Скопируйте полный путь к .msi файлу установщика AmneziaWG. Для этого, **удерживая Shift**, нажмите правой кнопкой мыши по нему -> Копировать как путь
-3.  Откройте [Командную строку от имени администратора](https://wiki.malw.link/windows/run)
+3.  Откройте Командную строку от имени администратора
 4.  Вставьте в командную строку скопированный путь, нажав по ней правой кнопкой мыши, нажмите Enter
 
 Таким образом, msi файл будет открыт от имени администратора, возможно, это решит проблему.
@@ -85,7 +85,7 @@ bash warp_generator.sh
 ### Решение 3: Удаление драйвера wintun:
 
 1.  Удалите AmneziaWG в "Программах и компонентах"
-2.  Откройте [Командную строку от имени администратора](https://wiki.malw.link/windows/run)
+2.  Откройте Командную строку от имени администратора
 3.  Выполните команды:
     ```bat
     dism /online /get-drivers /format:table > drivers.txt
@@ -103,7 +103,7 @@ bash warp_generator.sh
 
 ### Решение 4: AmneziaVPN вместо AmneziaWG
 
-Приложение [AmneziaVPN](https://wiki.malw.link/network/vpns/amneziavpn) полностью поддерживает конфиги протокола AmneziaWG.
+Приложение AmneziaVPN полностью поддерживает конфиги протокола AmneziaWG.
 
 ## Не работают соединения к локальной сети
 
@@ -117,6 +117,4 @@ bash warp_generator.sh
 
 Уберите [IPv6-адрес](https://ru.wikipedia.org/wiki/IPv6) в файле конфигурации.
 
-# Что-то не получается?
-
-Напишите в чат: https://t.me/immalware_chat
+Взято из репозитория [ImMALWARE](https://github.com/ImMALWARE/bash-warp-generator)
