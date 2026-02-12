@@ -40,7 +40,7 @@ bash warp_generator.sh
 ```
 6. После того, как конфиг сгенерируется, копируем его, либо скачиваем файлом по ссылке и импортируем в AmneziaVPN!👍
 7. После завершения можно **удалить codespace**:  
-   - Переходим в https://github.com/ImMALWARE/bash-warp-generator/codespaces
+   - Переходим в https://github.com/Protey/bash-warp-generator/codespaces
    - Нажимаем на три точки → **Delete**  
    *GitHub удаляет Codespaces автоматически через некоторое время бездействия, но лучше удалить сразу.*
 
